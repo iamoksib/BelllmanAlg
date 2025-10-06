@@ -1,0 +1,14 @@
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\bin\Debug\net9.0\BelllmanAlg.exe
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\bin\Debug\net9.0\BelllmanAlg.deps.json
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\bin\Debug\net9.0\BelllmanAlg.runtimeconfig.json
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\bin\Debug\net9.0\BelllmanAlg.dll
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\bin\Debug\net9.0\BelllmanAlg.pdb
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\obj\Debug\net9.0\BelllmanAlg.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\obj\Debug\net9.0\BelllmanAlg.AssemblyInfoInputs.cache
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\obj\Debug\net9.0\BelllmanAlg.AssemblyInfo.cs
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\obj\Debug\net9.0\BelllmanAlg.csproj.CoreCompileInputs.cache
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\obj\Debug\net9.0\BelllmanAlg.dll
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\obj\Debug\net9.0\refint\BelllmanAlg.dll
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\obj\Debug\net9.0\BelllmanAlg.pdb
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\obj\Debug\net9.0\BelllmanAlg.genruntimeconfig.cache
+C:\Users\belov\Desktop\ConsoleApp1\BelllmanAlg\obj\Debug\net9.0\ref\BelllmanAlg.dll
